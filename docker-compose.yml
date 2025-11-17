@@ -1,0 +1,18 @@
+version: "3.3"
+
+services:
+  news-things-backend:
+    build: .
+    ports:
+      - "80:5001"
+    environment:
+      - FLASK_ENV=production
+      - FLASK_HOST=0.0.0.0
+      - FLASK_PORT=5001
+    restart: unless-stopped
+    networks:
+      - news-things-network
+
+networks:
+  news-things-network:
+    driver: bridge

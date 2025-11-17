@@ -1,0 +1,33 @@
+# 排除版本控制目录
+.git
+.gitignore
+
+# 排除虚拟环境目录
+.venv
+venv
+env
+
+# 排除日志文件
+*.log
+
+# 排除Python缓存文件
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache
+.coverage
+
+# 排除IDE相关文件
+.vscode
+.idea
+*.swp
+*.swo
+
+# 排除操作系统文件
+.DS_Store
+Thumbs.db
+
+# 排除uv锁定文件（如果不需要）
+uv.lock
